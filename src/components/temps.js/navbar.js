@@ -1,4 +1,4 @@
-import React, { useContext } from 'react'; // 1. Import useContext
+import React, { useContext } from 'react'; 
 import { Container, Nav, Navbar } from 'react-bootstrap';
 import { authContext } from '../pages/auth-context'; 
 
